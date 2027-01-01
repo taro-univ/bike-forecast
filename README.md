@@ -1,5 +1,7 @@
 # シェアサイクルの予測
 
+[要件定義書とロードマップ](docs/requirements.md) ｜ [開発Issue一覧](https://github.com/taro-univ/bike-forecast/issues)
+
 ## 開発環境
 
 Ubuntu（WSL 2）のターミナルで、リポジトリ直下から実行する。Pythonは3.12を使う。
