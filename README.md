@@ -1,6 +1,6 @@
 # シェアサイクルの予測
 
-[要件定義書とロードマップ](docs/requirements.md) ｜ [開発Issue一覧](https://github.com/taro-univ/bike-forecast/issues)
+[要件定義書](docs/requirements.md) ｜ [開発方針とロードマップ](docs/development_plan.md) ｜ [開発Issue一覧](https://github.com/taro-univ/bike-forecast/issues)
 
 ## 開発環境
 
