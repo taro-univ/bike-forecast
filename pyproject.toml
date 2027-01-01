@@ -1,0 +1,24 @@
+[project]
+name = "bike-forecast"
+version = "0.1.0"
+description = "Share cycle trip data analysis and forecasting"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.2",
+    "pyarrow>=27.0.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.28,<0.12"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel",
+    "pytest",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
