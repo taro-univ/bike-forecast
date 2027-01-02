@@ -2,17 +2,17 @@
 
 ## 1. 目的・対象範囲
 
-本システムは、ステーションごとの貸出・返却需要を予測し、シェアサイクル運営事業者による自転車の再配置、新規ステーションの設置計画、潜在需要の分析、運営実績の評価を支援します。初期対象はニューヨークのCiti Bikeです。
+本システムは、ステーションごとの貸出・返却需要を予測し、シェアサイクル運営事業者による自転車の再配置、新規ステーションの設置計画、潜在需要の分析、運営実績の評価を支援します。初期対象はニューヨーク市、Jersey City、Hobokenを含むCiti Bikeのサービス提供地域全体です。
 
-**MVPの範囲** は、運営担当者が既存ステーションと対象期間を指定し、予測実行時の現在時刻を起点とした将来の貸出・返却件数を画面上で時系列に沿って確認できることです。
+**MVPの範囲** は、運営担当者が既存ステーションを選び、予測実行時点からニューヨーク現地時間の翌日末までの範囲で表示期間を指定し、貸出・返却の予測件数を30分単位で確認できることです。
 
 ## 2. MVPの機能要件と受け入れ条件案
 
 | ID | 機能 | 受け入れ条件案 |
 | --- | --- | --- |
 | **M1**<br>[#22](https://github.com/taro-univ/bike-forecast/issues/22) [#1](https://github.com/taro-univ/bike-forecast/issues/1) [#25](https://github.com/taro-univ/bike-forecast/issues/25) | 利用実績の集計 | 公開元から乗車履歴を取得・蓄積し、更新時も重複なく集計できます。対象期間の乗車履歴全件について、貸出・返却別に、ステーション・時間帯別の集計件数と対応付けできなかった件数の合計が元の件数と一致します。 |
-| **M2**<br>[#2](https://github.com/taro-univ/bike-forecast/issues/2) [#27](https://github.com/taro-univ/bike-forecast/issues/27) [#30](https://github.com/taro-univ/bike-forecast/issues/30) [#32](https://github.com/taro-univ/bike-forecast/issues/32) | 需要予測モデルの学習・評価 | 学習済みモデルのバージョンごとに、学習期間、評価期間、貸出・返却別の評価結果を参照できます。 |
-| **M3**<br>[#3](https://github.com/taro-univ/bike-forecast/issues/3) [#23](https://github.com/taro-univ/bike-forecast/issues/23) [#24](https://github.com/taro-univ/bike-forecast/issues/24) [#27](https://github.com/taro-univ/bike-forecast/issues/27) [#32](https://github.com/taro-univ/bike-forecast/issues/32) | 需要予測の実行・保存 | 再学習せずに実行時点から先の需要を予測できます。実績の最終時点と予測起点を区別します。実行日時、対象期間、モデルのバージョンから各回の結果を特定できます。 |
+| **M2**<br>[#2](https://github.com/taro-univ/bike-forecast/issues/2) [#27](https://github.com/taro-univ/bike-forecast/issues/27) [#30](https://github.com/taro-univ/bike-forecast/issues/30) [#32](https://github.com/taro-univ/bike-forecast/issues/32) | 需要予測モデルの学習・評価 | 運用に使うモデルの学習には、各ステーションで取得済みの全期間の実績を使います。評価では学習期間と評価期間を分けます。モデルのバージョンごとに、学習期間、評価期間、貸出・返却別の評価結果を参照できます。 |
+| **M3**<br>[#3](https://github.com/taro-univ/bike-forecast/issues/3) [#23](https://github.com/taro-univ/bike-forecast/issues/23) [#24](https://github.com/taro-univ/bike-forecast/issues/24) [#27](https://github.com/taro-univ/bike-forecast/issues/27) [#32](https://github.com/taro-univ/bike-forecast/issues/32) | 需要予測の実行・保存 | 再学習せずに手動で予測を実行し、実行時点から翌日末までの貸出・返却件数を30分単位で予測できます。実績の最終時点と予測起点を区別します。実行日時、対象期間、モデルのバージョンから各回の結果を特定できます。 |
 | **M4**<br>[#23](https://github.com/taro-univ/bike-forecast/issues/23) [#4](https://github.com/taro-univ/bike-forecast/issues/4) [#26](https://github.com/taro-univ/bike-forecast/issues/26) | 需要予測の表示 | 選択したステーションと期間の貸出・返却予測を同じ時間軸に表示します。予測実行日時、時刻の基準、取得済み実績の範囲を確認でき、予測値が0件の場合と予測結果がない場合を区別できます。 |
 | **M5**<br>[#5](https://github.com/taro-univ/bike-forecast/issues/5) [#28](https://github.com/taro-univ/bike-forecast/issues/28) | デプロイ環境での動作 | デプロイ先で予測の実行から画面表示までを再現でき、地点や期間を切り替えても画面の件数が保存済みの予測結果と一致します。 |
 
@@ -73,21 +73,21 @@
 | **V2**<br>[#29](https://github.com/taro-univ/bike-forecast/issues/29) [#14](https://github.com/taro-univ/bike-forecast/issues/14) | 地点ごとに保存済みの予測と後から取得した実績を照合できます。当時の配送クラスタごとに予測と実績をそれぞれ集計して比較できます。地図から各地点の予測誤差と在庫推移を確認できます。 |
 | [V3](https://github.com/taro-univ/bike-forecast/issues/15) | 標準波形からの逸脱、予測を上回った利用、在庫制約を伴う実績の下振れを区別し、該当地点と時間帯を確認できます。 |
 
-## 5. 拡張候補
+## 5. 定期実行と拡張候補
 
 | 対象 | 機能 |
 | --- | --- |
-| 学習・予測 [#32](https://github.com/taro-univ/bike-forecast/issues/32) | 学習ジョブと未来予測ジョブをそれぞれ独立した周期で実行します。 |
-| 潜在需要の通知 [#31](https://github.com/taro-univ/bike-forecast/issues/31) | 全ステーションの所定の過去期間を低優先度で定期的に再推定します。在庫制約と推定需要が実績を上回る差に基づき、下限を満たす上位の候補をホーム画面に表示します。各候補から地点別の分析画面に移動できます。 |
+| 学習・予測 [#32](https://github.com/taro-univ/bike-forecast/issues/32) | [運用方針](system/decisions/0003_training_and_forecasting.md)に従い、毎月15日に前月分の乗車実績を取得してから学習し、毎晩の気象予報取得後に需要予測を実行します。両ジョブの実行時刻を個別に設定できます。 |
+| 潜在需要の通知（拡張候補） [#31](https://github.com/taro-univ/bike-forecast/issues/31) | 全ステーションの所定の過去期間を低優先度で定期的に再推定します。在庫制約と推定需要が実績を上回る差に基づき、下限を満たす上位の候補をホーム画面に表示します。各候補から地点別の分析画面に移動できます。 |
 
 ## 6. 未定事項
 
 | 領域 | 未定の項目 | 候補・想定 |
 | --- | --- | --- |
-| 需要予測 | 時間粒度、予測期間、学習期間、モデル、説明変数、ステーションIDの対応付け | 新設候補地の予測期間は数か月程度 |
+| 需要予測 | モデル、説明変数、ステーションIDの対応付け | 未定 |
 | 需要特性 | 分類数、分類方法、更新時期、予測への利用方法 | ハブ型・欠乏型・バランス型、学習時の更新、分類別モデルまたは説明変数としての利用 |
 | 配送 | 徒歩許容距離、車両の移動・積載・稼働条件、クラスタの構成方法 | 収容台数で重み付けした需要特性分類の構成比 |
 | 評価 | 予測精度の採用基準、実績ゼロの扱い、地点間の誤差相殺の許容条件、運営成果の指標 | 配送クラスタ別の合計に対するMAPEと地点別評価の併用、配送費用、機会損失 |
 | 潜在需要 | 候補の抽出条件、推定方法、観測間隔・停止・欠測の扱い、再推定時の学習期間、通知対象期間・差の下限・表示件数 | 在庫制約と予測差の組み合わせ |
-| 新規設置 | 周辺情報の種類、取得時点、未知地点への適用条件 | 土地利用、用途別床面積、住宅戸数、駅、周辺ステーション、暦、気象 |
-| 非機能・運用 | 処理時間、安定性、更新頻度、デプロイ環境、アクセス範囲 | 未定 |
+| 新規設置 | 候補地の予測期間、周辺情報の種類、取得時点、未知地点への適用条件 | 予測期間は数か月程度。周辺情報は土地利用、用途別床面積、住宅戸数、駅、周辺ステーション、暦、気象 |
+| 非機能・運用 | 処理時間、安定性、クラウドのサービス選定、アクセス範囲 | [システム設計の前提条件](system/requirements.md)に基づくクラウド運用 |
