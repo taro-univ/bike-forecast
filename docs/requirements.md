@@ -4,7 +4,7 @@
 
 本システムは、ステーションごとの貸出・返却需要を予測し、シェアサイクル運営事業者による自転車の再配置、新規ステーションの設置計画、潜在需要の分析、運営実績の評価を支援します。初期対象はニューヨーク市、Jersey City、Hobokenを含むCiti Bikeのサービス提供地域全体です。
 
-**MVPの範囲** は、運営担当者が既存ステーションを選び、予測実行時点からニューヨーク現地時間の翌日末までの範囲で表示期間を指定し、貸出・返却の予測件数を30分単位で確認できることです。
+**MVPの範囲** は、運営担当者が既存ステーションを選び、予測実行時点から業務対象日の翌日末（ニューヨーク現地時間）までの範囲で表示期間を指定し、貸出・返却の予測件数を30分単位で確認できることです。
 
 ## 2. MVPの機能要件と受け入れ条件案
 
@@ -12,7 +12,7 @@
 | --- | --- | --- |
 | **M1**<br>[#22](https://github.com/taro-univ/bike-forecast/issues/22) [#1](https://github.com/taro-univ/bike-forecast/issues/1) [#25](https://github.com/taro-univ/bike-forecast/issues/25) | 利用実績の集計 | 公開元から乗車履歴を取得・蓄積し、更新時も重複なく集計できます。対象期間の乗車履歴全件について、貸出・返却別に、ステーション・時間帯別の集計件数と対応付けできなかった件数の合計が元の件数と一致します。 |
 | **M2**<br>[#2](https://github.com/taro-univ/bike-forecast/issues/2) [#27](https://github.com/taro-univ/bike-forecast/issues/27) [#30](https://github.com/taro-univ/bike-forecast/issues/30) [#32](https://github.com/taro-univ/bike-forecast/issues/32) | 需要予測モデルの学習・評価 | 運用に使うモデルの学習には、各ステーションで取得済みの全期間の実績を使います。評価では学習期間と評価期間を分けます。モデルのバージョンごとに、学習期間、評価期間、貸出・返却別の評価結果を参照できます。 |
-| **M3**<br>[#3](https://github.com/taro-univ/bike-forecast/issues/3) [#23](https://github.com/taro-univ/bike-forecast/issues/23) [#24](https://github.com/taro-univ/bike-forecast/issues/24) [#27](https://github.com/taro-univ/bike-forecast/issues/27) [#32](https://github.com/taro-univ/bike-forecast/issues/32) | 需要予測の実行・保存 | 再学習せずに手動で予測を実行し、実行時点から翌日末までの貸出・返却件数を30分単位で予測できます。実績の最終時点と予測起点を区別します。実行日時、対象期間、モデルのバージョンから各回の結果を特定できます。 |
+| **M3**<br>[#3](https://github.com/taro-univ/bike-forecast/issues/3) [#23](https://github.com/taro-univ/bike-forecast/issues/23) [#24](https://github.com/taro-univ/bike-forecast/issues/24) [#27](https://github.com/taro-univ/bike-forecast/issues/27) [#32](https://github.com/taro-univ/bike-forecast/issues/32) | 需要予測の実行・保存 | 再学習せずに手動で予測を実行し、実行時点から業務対象日の翌日末までの貸出・返却件数を30分単位で予測できます。実績の最終時点と予測起点を区別します。実行日時、対象期間、モデルのバージョンから各回の結果を特定できます。 |
 | **M4**<br>[#23](https://github.com/taro-univ/bike-forecast/issues/23) [#4](https://github.com/taro-univ/bike-forecast/issues/4) [#26](https://github.com/taro-univ/bike-forecast/issues/26) | 需要予測の表示 | 選択したステーションと期間の貸出・返却予測を同じ時間軸に表示します。予測実行日時、時刻の基準、取得済み実績の範囲を確認でき、予測値が0件の場合と予測結果がない場合を区別できます。 |
 | **M5**<br>[#5](https://github.com/taro-univ/bike-forecast/issues/5) [#28](https://github.com/taro-univ/bike-forecast/issues/28) | デプロイ環境での動作 | デプロイ先で予測の実行から画面表示までを再現でき、地点や期間を切り替えても画面の件数が保存済みの予測結果と一致します。 |
 

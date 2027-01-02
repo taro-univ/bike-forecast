@@ -19,7 +19,7 @@ MVPの到達点は、運営担当者が既存ステーションの未来の貸�
 
 | 2027年 | 到達点 | レビューで確認すること | 関連Issue |
 | --- | --- | --- | --- |
-| 1/2〜1/15 | 未来予測のプロトタイプ | 乗車実績を取得・加工し、初期モデルの学習と実行時点から翌日末までの30分単位の予測を実行します。バックエンドを通じてブラウザで地点を選び、貸出・返却の予測波形を確認します。 | [#33](https://github.com/taro-univ/bike-forecast/issues/33) [#22](https://github.com/taro-univ/bike-forecast/issues/22) [#1](https://github.com/taro-univ/bike-forecast/issues/1) [#2](https://github.com/taro-univ/bike-forecast/issues/2) [#3](https://github.com/taro-univ/bike-forecast/issues/3) [#23](https://github.com/taro-univ/bike-forecast/issues/23) [#4](https://github.com/taro-univ/bike-forecast/issues/4) |
+| 1/2〜1/15 | 未来予測のプロトタイプ | 乗車実績を取得・加工し、初期モデルの学習と実行時点から業務対象日の翌日末までの30分単位の予測を実行します。バックエンドを通じてブラウザで地点を選び、貸出・返却の予測波形を確認します。 | [#33](https://github.com/taro-univ/bike-forecast/issues/33) [#22](https://github.com/taro-univ/bike-forecast/issues/22) [#1](https://github.com/taro-univ/bike-forecast/issues/1) [#2](https://github.com/taro-univ/bike-forecast/issues/2) [#3](https://github.com/taro-univ/bike-forecast/issues/3) [#23](https://github.com/taro-univ/bike-forecast/issues/23) [#4](https://github.com/taro-univ/bike-forecast/issues/4) |
 | 1/16〜1/29 | 実績の更新と画面の改善 | 公開遅延や再取得があっても、対象期間を切り替えて取得済み実績と未来予測を区別できます。初回デモで判明した課題も確認します。 | [#24](https://github.com/taro-univ/bike-forecast/issues/24) [#25](https://github.com/taro-univ/bike-forecast/issues/25) [#26](https://github.com/taro-univ/bike-forecast/issues/26) |
 | 1/30〜2/12 | MVPの動作と再現性 | 更新前の予測を追跡でき、デプロイ先で予測から画面表示まで再現できます。構成をレビューし、改修の必要性を判断します。 | [#27](https://github.com/taro-univ/bike-forecast/issues/27) [#5](https://github.com/taro-univ/bike-forecast/issues/5) [#28](https://github.com/taro-univ/bike-forecast/issues/28) |
 
