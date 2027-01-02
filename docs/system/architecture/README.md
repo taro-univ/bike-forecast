@@ -21,4 +21,4 @@
 - [ADR 0004　フロントエンドとバックエンドの通信方式](../decisions/0004_rest_api.md)
 - [ADR 0012　リポジトリのディレクトリ構成](../decisions/0012_repository_structure.md)
 
-図の粒度と表記は、C4モデルの[配置図](https://c4model.com/diagrams/deployment)と[表記指針](https://c4model.com/diagrams/notation)を参考にしています。図形と線の意味は図下部の凡例に示します。
+図の粒度と表記は、C4モデルの[配置図](https://c4model.com/diagrams/deployment)と[表記指針](https://c4model.com/diagrams/notation)を参考にしています。

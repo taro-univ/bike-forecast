@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1780" height="1100" viewBox="0 0 1780 1100" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1780" height="1014" viewBox="0 0 1780 1014" role="img" aria-labelledby="title desc">
   <title id="title">Bike Forecast ローカル開発環境のシステム構成図</title>
   <desc id="desc">ブラウザはViteから画面を読み込み、FastAPIに予測を問い合わせる。ジョブとAPIはWSLの保存領域を介して連携し、分析用のNotebookも加工済みデータを参照する。</desc>
-  <rect width="1780" height="1100" fill="#FFFFFF" />
+  <rect width="1780" height="1014" fill="#FFFFFF" />
   <defs>
     <marker id="arrow16568A" markerWidth="13" markerHeight="13" refX="12" refY="6" orient="auto" markerUnits="userSpaceOnUse">
       <path d="M0 0 L12 6 L0 12 Z" fill="#16568A" />
@@ -123,9 +123,4 @@
   <polyline points="1310,424 1310,540" stroke="#00695E" stroke-width="2.4" fill="none" marker-end="url(#arrow00695E)" />
   <text x="1333" y="469.95" fill="#00695E" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="17" font-weight="700" text-anchor="start">分析用データを参照</text>
   <text x="1333" y="499.6" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="16" font-weight="400" text-anchor="start">Parquet ファイルの読み取り</text>
-  <polyline points="32,1007 1748,1007" stroke="#A3B5C2" stroke-width="1.5" fill="none" marker-end="none" />
-  <text x="34" y="1054.3" fill="#152D43" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="18" font-weight="700" text-anchor="start">凡例</text>
-  <text x="112" y="1053.6" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="16" font-weight="400" text-anchor="start">立体枠  実行環境　　破線枠  Compose 管理範囲　　円柱  DB ファイル　　書類  その他のファイル</text>
-  <polyline points="941,1048 1000,1048" stroke="#152D43" stroke-width="2.3" fill="none" marker-end="url(#arrow152D43)" />
-  <text x="1016" y="1053.6" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="16" font-weight="400" text-anchor="start">呼び出し元から接続先へ　　青  Web 通信　　緑  ファイルアクセス　　茶  外部通信</text>
 </svg>
