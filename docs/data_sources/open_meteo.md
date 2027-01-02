@@ -1,14 +1,14 @@
-# Open-Meteoの翌日予報・過去の予報・再解析
+# Open-Meteoの翌日・翌々日の予報・過去の予報・再解析
 
 調査日 2027-01-02（日本時間）｜ [気象データの比較](weather.md)・[要件 M2・M3](../requirements.md)
 
-## 翌日の時間別予報
+## 翌日・翌々日の時間別予報
 
 [Forecast API](https://open-meteo.com/en/docs)は緯度経度、気象要素、日数を指定して時間別予報を一括取得できる。過去の24時間先予報を取得するAPIとは用途が異なる。
 
-**実測**　マンハッタンの E 61 St & Madison Ave 付近（40.7648, −73.9704）で[モデルをGFSに指定したリクエスト](https://api.open-meteo.com/v1/forecast?forecast_days=3&latitude=40.7648&longitude=-73.9704&hourly=temperature_2m,precipitation,wind_speed_10m&timezone=America%2FNew_York&models=gfs_global)を実行した。現地1月1日〜3日の72時点に気温・降水量・風速があり、翌日1月2日の全24時点と1月3日00時を含んだ。返却格子の中心は40.709396, −73.94531。URLを再実行すると対象日は変わる。
+**実測**　マンハッタンの E 61 St & Madison Ave 付近（40.7648, −73.9704）で[モデルをGFSに指定したリクエスト](https://api.open-meteo.com/v1/forecast?forecast_days=3&latitude=40.7648&longitude=-73.9704&hourly=temperature_2m,precipitation,wind_speed_10m&timezone=America%2FNew_York&models=gfs_global)を実行した。現地1月1日〜3日の72時点に気温・降水量・風速があり、翌日と翌々日（1月2日・3日）の計48時点を含んだ。返却格子の中心は40.709396, −73.94531。URLを再実行すると対象日は変わる。
 
-- `forecast_days=3` は当日を含む。降水量は表示時刻までの直前1時間の合計。気温と風速は表示時刻の値。
+- `forecast_days=3` は当日を含む。降水量は表示時刻までの直前1時間の合計。気温と風速は表示時刻の値。上記の3日分の応答には1月3日23時〜24時の降水量を示す1月4日00時の値が含まれない。両日分の降水量を揃える場合は、例えば `forecast_days=4` で取得し、必要な区間を抽出する。
 - `timezone=America/New_York` の日付で確認した。夏時間の切替を扱う際はUTCで時刻を取得し、現地日付で抽出する方法がある。
 - [料金・利用条件](https://open-meteo.com/en/pricing)によると無料APIは非商用向けで1日10,000コールの制限がある。データの出典と加工の有無を表示する。公開用途と地点数に応じた利用条件の確認が必要。
 
