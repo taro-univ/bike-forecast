@@ -8,6 +8,10 @@
 
 [GBFS](citi_bike_gbfs.md)では現在の在庫を確認できるが、ある時点の在庫からその間の貸出件数と返却件数をそれぞれ復元することはできない。
 
+## 学習用の気象実績と翌日予報
+
+[気象データの比較と連携方法](weather.md)に、2013年以降の観測実績、前日に一括取得する翌日分の時間別予報、過去の24時間先予報の違いをまとめた。学習と予測で対応する項目、単位、降水量の集計区間も記載している。
+
 ## データソース別の調査結果
 
 | データソース | 提供単位・対象 | 時刻や期間について確認した点 |
@@ -16,7 +20,8 @@
 | [Citi Bike GBFS](citi_bike_gbfs.md) | 地点別の収容台数・最新在庫 | 配信の基準時刻と地点の最終報告時刻 |
 | [bike-sharing-history](bike_sharing_history.md) | 第三者が収集した地点別在庫 | 収集記録の間隔と欠測 |
 | [IEM ASOS 1分観測](iem_asos_1min.md) | 観測所ごとの分単位の気象 | 観測から公開までの遅れ |
-| [IEM ASOS・METAR](iem_asos_metar.md) | 観測所ごとの定時報・特別報 | 降水量の集計区間 |
+| [IEM ASOS・METAR](iem_asos_metar.md) | 観測所ごとの定時報・特別報 | 2013〜2026年の4観測所の収録状況と降水量の集計区間 |
+| [Open-Meteo](open_meteo.md) | 翌日予報・過去の予報・再解析 | GFSの24時間先予報の項目別収録期間 |
 | [NWS気象予報](nws_forecast.md) | 格子ごとの時間別・要素別予報 | 更新時刻と予報対象期間 |
 | [NYC PLUTO](nyc_pluto.md) | 課税区画の土地利用・床面積・住宅戸数 | リリース版と分析対象時点 |
 | [MTA Subway Stations](mta_subway_stations.md) | 地下鉄・Staten Island Railwayの駅 | 現在の駅と過去の駅位置 |
