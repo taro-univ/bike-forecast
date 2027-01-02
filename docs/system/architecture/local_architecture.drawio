@@ -1,0 +1,426 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram name="ローカル開発環境" id="local-deployment">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="1780" pageHeight="1100" pageScale="1" background="#ffffff" math="0" shadow="0" guides="1" connect="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell parent="1" id="part-2" vertex="1" value="" style="rounded=0;fillColor=#16568A;strokeColor=none;strokeWidth=1.5;dashed=0;dashPattern=6 4;html=0;">
+          <mxGeometry x="32" y="29" width="7" height="59" as="geometry" />
+        </mxCell>
+        <mxCell parent="1" id="part-3" vertex="1" value="BIKE FORECAST     /     シェアサイクル運営支援" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=17;fontStyle=1;fontColor=#16568A;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="56" y="26.0" width="630" height="26" as="geometry" />
+        </mxCell>
+        <mxCell parent="1" id="part-4" vertex="1" value="ローカル開発環境のシステム構成図" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=33;fontStyle=1;fontColor=#152D43;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="54" y="50.5" width="1270" height="51" as="geometry" />
+        </mxCell>
+        <mxCell parent="1" id="part-5" vertex="1" value="C4  /  Deployment     •     MVP     /     #33" style="text;align=right;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=19;fontStyle=1;fontColor=#3C566C;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="1220" y="58.5" width="523" height="29" as="geometry" />
+        </mxCell>
+        <mxCell parent="1" id="line-6" edge="1" style="edgeStyle=none;rounded=0;startArrow=none;strokeColor=#152D43;strokeWidth=2;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="32" y="111" as="sourcePoint" />
+            <mxPoint x="1748" y="111" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell parent="1" id="wsl" vertex="1" value="" style="rounded=0;fillColor=#F6F9FC;strokeColor=#658197;strokeWidth=1.7;dashed=0;dashPattern=6 4;html=0;">
+          <mxGeometry x="485" y="144" width="1263" height="838" as="geometry" />
+        </mxCell>
+        <mxCell parent="wsl" id="part-8" vertex="1" value="WSL 2  /  Ubuntu" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=24;fontStyle=1;fontColor=#152D43;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="23" y="14.5" width="540" height="37" as="geometry" />
+        </mxCell>
+        <mxCell parent="wsl" id="part-9" vertex="1" value="開発用ソースコードを各コンテナにバインドマウント" style="text;align=right;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=16;fontStyle=0;fontColor=#3C566C;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="620" y="20.5" width="615" height="25" as="geometry" />
+        </mxCell>
+        <mxCell parent="wsl" id="compose" vertex="1" value="" style="rounded=0;fillColor=#EFF5FB;strokeColor=#658197;strokeWidth=1.5;dashed=1;dashPattern=6 4;html=0;">
+          <mxGeometry x="27" y="69" width="513" height="741" as="geometry" />
+        </mxCell>
+        <mxCell parent="compose" id="part-11" vertex="1" value="Docker Compose 管理対象" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=19;fontStyle=1;fontColor=#16568A;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="29" y="14.5" width="440" height="29" as="geometry" />
+        </mxCell>
+        <mxCell parent="compose" id="vite" vertex="1" value="" style="group;html=0;">
+          <mxGeometry x="37" y="70" width="438" height="162" as="geometry" />
+        </mxCell>
+        <mxCell parent="vite" id="line-13" edge="1" style="edgeStyle=none;rounded=0;startArrow=none;strokeColor=#16568A;strokeWidth=1.7;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="12" as="sourcePoint" />
+            <mxPoint x="426" y="162" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="12" y="0" />
+              <mxPoint x="438" y="0" />
+              <mxPoint x="438" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell parent="vite" id="line-14" edge="1" style="edgeStyle=none;rounded=0;startArrow=none;strokeColor=#16568A;strokeWidth=1.7;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="426" y="12" as="sourcePoint" />
+            <mxPoint x="438" y="0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell parent="vite" id="part-15" vertex="1" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#16568A;strokeWidth=1.7;dashed=0;dashPattern=6 4;html=0;">
+          <mxGeometry x="0" y="12" width="426" height="150" as="geometry" />
+        </mxCell>
+        <mxCell parent="vite" id="part-16" vertex="1" value="" style="rounded=0;fillColor=#E5EFF7;strokeColor=none;strokeWidth=1.5;dashed=0;dashPattern=6 4;html=0;">
+          <mxGeometry x="1" y="13" width="424" height="41" as="geometry" />
+        </mxCell>
+        <mxCell parent="vite" id="part-17" vertex="1" value="«Docker container»   フロントエンド" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=16;fontStyle=1;fontColor=#16568A;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="17" y="20.5" width="399" height="25" as="geometry" />
+        </mxCell>
+        <mxCell parent="vite" id="part-18" vertex="1" value="Vite 開発サーバー" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=23;fontStyle=1;fontColor=#152D43;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="18" y="58.0" width="401" height="36" as="geometry" />
+        </mxCell>
+        <mxCell parent="vite" id="part-19" vertex="1" value="Node.js 24  /  npm" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=17;fontStyle=1;fontColor=#16568A;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="18" y="95.0" width="399" height="26" as="geometry" />
+        </mxCell>
+        <mxCell parent="vite" id="part-20" vertex="1" value="HTML・JS・CSS を配信" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=17;fontStyle=0;fontColor=#3C566C;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="18" y="124.0" width="399" height="26" as="geometry" />
+        </mxCell>
+        <mxCell parent="compose" id="api" vertex="1" value="" style="group;html=0;">
+          <mxGeometry x="37" y="264" width="438" height="195" as="geometry" />
+        </mxCell>
+        <mxCell parent="api" id="line-22" edge="1" style="edgeStyle=none;rounded=0;startArrow=none;strokeColor=#16568A;strokeWidth=1.7;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="12" as="sourcePoint" />
+            <mxPoint x="426" y="195" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="12" y="0" />
+              <mxPoint x="438" y="0" />
+              <mxPoint x="438" y="183" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell parent="api" id="line-23" edge="1" style="edgeStyle=none;rounded=0;startArrow=none;strokeColor=#16568A;strokeWidth=1.7;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="426" y="12" as="sourcePoint" />
+            <mxPoint x="438" y="0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell parent="api" id="part-24" vertex="1" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#16568A;strokeWidth=1.7;dashed=0;dashPattern=6 4;html=0;">
+          <mxGeometry x="0" y="12" width="426" height="183" as="geometry" />
+        </mxCell>
+        <mxCell parent="api" id="part-25" vertex="1" value="" style="rounded=0;fillColor=#E5EFF7;strokeColor=none;strokeWidth=1.5;dashed=0;dashPattern=6 4;html=0;">
+          <mxGeometry x="1" y="13" width="424" height="41" as="geometry" />
+        </mxCell>
+        <mxCell parent="api" id="part-26" vertex="1" value="«Docker container»   バックエンド" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=16;fontStyle=1;fontColor=#16568A;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="17" y="20.5" width="399" height="25" as="geometry" />
+        </mxCell>
+        <mxCell parent="api" id="part-27" vertex="1" value="FastAPI  /  REST API" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=23;fontStyle=1;fontColor=#152D43;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="18" y="58.0" width="401" height="36" as="geometry" />
+        </mxCell>
+        <mxCell parent="api" id="part-28" vertex="1" value="Python 3.12  /  uv" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=17;fontStyle=1;fontColor=#16568A;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="18" y="95.0" width="399" height="26" as="geometry" />
+        </mxCell>
+        <mxCell parent="api" id="part-29" vertex="1" value="地点情報・保存済みの最新予測を提供" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=17;fontStyle=0;fontColor=#3C566C;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="18" y="124.0" width="399" height="26" as="geometry" />
+        </mxCell>
+        <mxCell parent="api" id="part-30" vertex="1" value="共通パッケージ   data_access" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=17;fontStyle=0;fontColor=#3C566C;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="18" y="153.0" width="399" height="26" as="geometry" />
+        </mxCell>
+        <mxCell parent="compose" id="jobs" vertex="1" value="" style="group;html=0;">
+          <mxGeometry x="37" y="491" width="438" height="222" as="geometry" />
+        </mxCell>
+        <mxCell parent="jobs" id="line-32" edge="1" style="edgeStyle=none;rounded=0;startArrow=none;strokeColor=#16568A;strokeWidth=1.7;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="12" as="sourcePoint" />
+            <mxPoint x="426" y="222" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="12" y="0" />
+              <mxPoint x="438" y="0" />
+              <mxPoint x="438" y="210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell parent="jobs" id="line-33" edge="1" style="edgeStyle=none;rounded=0;startArrow=none;strokeColor=#16568A;strokeWidth=1.7;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="426" y="12" as="sourcePoint" />
+            <mxPoint x="438" y="0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell parent="jobs" id="part-34" vertex="1" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#16568A;strokeWidth=1.7;dashed=0;dashPattern=6 4;html=0;">
+          <mxGeometry x="0" y="12" width="426" height="210" as="geometry" />
+        </mxCell>
+        <mxCell parent="jobs" id="part-35" vertex="1" value="" style="rounded=0;fillColor=#E5EFF7;strokeColor=none;strokeWidth=1.5;dashed=0;dashPattern=6 4;html=0;">
+          <mxGeometry x="1" y="13" width="424" height="41" as="geometry" />
+        </mxCell>
+        <mxCell parent="jobs" id="part-36" vertex="1" value="«Docker container»   ジョブ実行環境" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=16;fontStyle=1;fontColor=#16568A;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="17" y="20.5" width="399" height="25" as="geometry" />
+        </mxCell>
+        <mxCell parent="jobs" id="part-37" vertex="1" value="bike_forecast  /  専用 CLI" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=23;fontStyle=1;fontColor=#152D43;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="18" y="58.0" width="401" height="36" as="geometry" />
+        </mxCell>
+        <mxCell parent="jobs" id="part-38" vertex="1" value="Python 3.12  /  uv" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=17;fontStyle=1;fontColor=#16568A;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="18" y="95.0" width="399" height="26" as="geometry" />
+        </mxCell>
+        <mxCell parent="jobs" id="part-39" vertex="1" value="データ取得・加工、モデル学習、需要予測" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=17;fontStyle=0;fontColor=#3C566C;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="18" y="124.0" width="399" height="26" as="geometry" />
+        </mxCell>
+        <mxCell parent="jobs" id="part-40" vertex="1" value="在庫推移の算出・時間帯別の属性判定" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=17;fontStyle=0;fontColor=#3C566C;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="18" y="153.0" width="399" height="26" as="geometry" />
+        </mxCell>
+        <mxCell parent="jobs" id="part-41" vertex="1" value="共通パッケージ   data_access" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=17;fontStyle=0;fontColor=#3C566C;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="18" y="182.0" width="399" height="26" as="geometry" />
+        </mxCell>
+        <mxCell parent="wsl" id="notebook" vertex="1" value="" style="group;html=0;">
+          <mxGeometry x="780" y="86" width="436" height="194" as="geometry" />
+        </mxCell>
+        <mxCell parent="notebook" id="line-43" edge="1" style="edgeStyle=none;rounded=0;startArrow=none;strokeColor=#00695E;strokeWidth=1.7;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="12" as="sourcePoint" />
+            <mxPoint x="424" y="194" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="12" y="0" />
+              <mxPoint x="436" y="0" />
+              <mxPoint x="436" y="182" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell parent="notebook" id="line-44" edge="1" style="edgeStyle=none;rounded=0;startArrow=none;strokeColor=#00695E;strokeWidth=1.7;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="424" y="12" as="sourcePoint" />
+            <mxPoint x="436" y="0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell parent="notebook" id="part-45" vertex="1" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#00695E;strokeWidth=1.7;dashed=0;dashPattern=6 4;html=0;">
+          <mxGeometry x="0" y="12" width="424" height="182" as="geometry" />
+        </mxCell>
+        <mxCell parent="notebook" id="part-46" vertex="1" value="" style="rounded=0;fillColor=#E0F2ED;strokeColor=none;strokeWidth=1.5;dashed=0;dashPattern=6 4;html=0;">
+          <mxGeometry x="1" y="13" width="422" height="41" as="geometry" />
+        </mxCell>
+        <mxCell parent="notebook" id="part-47" vertex="1" value="«Python 仮想環境»   分析・モデル開発" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=16;fontStyle=1;fontColor=#00695E;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="17" y="20.5" width="397" height="25" as="geometry" />
+        </mxCell>
+        <mxCell parent="notebook" id="part-48" vertex="1" value="Jupyter Notebook" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=23;fontStyle=1;fontColor=#152D43;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="18" y="58.0" width="399" height="36" as="geometry" />
+        </mxCell>
+        <mxCell parent="notebook" id="part-49" vertex="1" value="Python 3.12  /  uv" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=17;fontStyle=1;fontColor=#00695E;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="18" y="95.0" width="397" height="26" as="geometry" />
+        </mxCell>
+        <mxCell parent="notebook" id="part-50" vertex="1" value="データの確認・分析とモデルの実験" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=17;fontStyle=0;fontColor=#3C566C;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="18" y="124.0" width="397" height="26" as="geometry" />
+        </mxCell>
+        <mxCell parent="notebook" id="part-51" vertex="1" value="共通パッケージ   data_access" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=17;fontStyle=0;fontColor=#3C566C;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="18" y="153.0" width="397" height="26" as="geometry" />
+        </mxCell>
+        <mxCell parent="wsl" id="store" vertex="1" value="" style="rounded=0;fillColor=#EEF7F4;strokeColor=#00695E;strokeWidth=1.7;dashed=0;dashPattern=6 4;html=0;">
+          <mxGeometry x="766" y="396" width="464" height="414" as="geometry" />
+        </mxCell>
+        <mxCell parent="store" id="part-53" vertex="1" value="ローカルファイルシステム" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=21;fontStyle=1;fontColor=#00695E;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="22" y="13.5" width="425" height="33" as="geometry" />
+        </mxCell>
+        <mxCell parent="store" id="duck" vertex="1" value="" style="shape=cylinder3;size=10;boundedLbl=1;fillColor=#FFFFFF;strokeColor=#00695E;strokeWidth=1.6;html=0;">
+          <mxGeometry x="25" y="64" width="414" height="105" as="geometry" />
+        </mxCell>
+        <mxCell parent="duck" id="part-55" vertex="1" value="DuckDB ファイル" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=19;fontStyle=1;fontColor=#152D43;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="21" y="34.5" width="373" height="29" as="geometry" />
+        </mxCell>
+        <mxCell parent="duck" id="part-56" vertex="1" value="予測結果・ジョブ実行履歴" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=16;fontStyle=0;fontColor=#3C566C;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="21" y="67.5" width="377" height="25" as="geometry" />
+        </mxCell>
+        <mxCell parent="store" id="files" vertex="1" value="" style="shape=note;size=17;fillColor=#FFFFFF;strokeColor=#00695E;strokeWidth=1.6;html=0;">
+          <mxGeometry x="25" y="187" width="414" height="92" as="geometry" />
+        </mxCell>
+        <mxCell parent="files" id="part-58" vertex="1" value="データファイル" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=19;fontStyle=1;fontColor=#152D43;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="21" y="21.5" width="373" height="29" as="geometry" />
+        </mxCell>
+        <mxCell parent="files" id="part-59" vertex="1" value="生データ・加工済みデータ（Parquet）" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=16;fontStyle=0;fontColor=#3C566C;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="21" y="54.5" width="377" height="25" as="geometry" />
+        </mxCell>
+        <mxCell parent="store" id="models" vertex="1" value="" style="shape=note;size=17;fillColor=#FFFFFF;strokeColor=#00695E;strokeWidth=1.6;html=0;">
+          <mxGeometry x="25" y="297" width="414" height="92" as="geometry" />
+        </mxCell>
+        <mxCell parent="models" id="part-61" vertex="1" value="モデルファイル" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=19;fontStyle=1;fontColor=#152D43;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="21" y="21.5" width="373" height="29" as="geometry" />
+        </mxCell>
+        <mxCell parent="models" id="part-62" vertex="1" value="バージョン別の学習済みモデル" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=16;fontStyle=0;fontColor=#3C566C;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="21" y="54.5" width="377" height="25" as="geometry" />
+        </mxCell>
+        <mxCell parent="1" id="browser" vertex="1" value="" style="group;html=0;">
+          <mxGeometry x="32" y="215" width="311" height="442" as="geometry" />
+        </mxCell>
+        <mxCell parent="browser" id="line-64" edge="1" style="edgeStyle=none;rounded=0;startArrow=none;strokeColor=#16568A;strokeWidth=1.7;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="12" as="sourcePoint" />
+            <mxPoint x="299" y="442" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="12" y="0" />
+              <mxPoint x="311" y="0" />
+              <mxPoint x="311" y="430" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell parent="browser" id="line-65" edge="1" style="edgeStyle=none;rounded=0;startArrow=none;strokeColor=#16568A;strokeWidth=1.7;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="299" y="12" as="sourcePoint" />
+            <mxPoint x="311" y="0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell parent="browser" id="part-66" vertex="1" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#16568A;strokeWidth=1.7;dashed=0;dashPattern=6 4;html=0;">
+          <mxGeometry x="0" y="12" width="299" height="430" as="geometry" />
+        </mxCell>
+        <mxCell parent="browser" id="part-67" vertex="1" value="" style="rounded=0;fillColor=#E5EFF7;strokeColor=none;strokeWidth=1.5;dashed=0;dashPattern=6 4;html=0;">
+          <mxGeometry x="1" y="13" width="297" height="41" as="geometry" />
+        </mxCell>
+        <mxCell parent="browser" id="part-68" vertex="1" value="«実行環境»   Web ブラウザ" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=16;fontStyle=1;fontColor=#16568A;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="17" y="20.5" width="272" height="25" as="geometry" />
+        </mxCell>
+        <mxCell parent="browser" id="part-69" vertex="1" value="React アプリケーション" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=23;fontStyle=1;fontColor=#152D43;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="18" y="58.0" width="274" height="36" as="geometry" />
+        </mxCell>
+        <mxCell parent="browser" id="part-70" vertex="1" value="TypeScript  /  CSR" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=17;fontStyle=1;fontColor=#16568A;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="18" y="95.0" width="272" height="26" as="geometry" />
+        </mxCell>
+        <mxCell parent="browser" id="part-71" vertex="1" value="地点選択・期間指定・予測表示" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=17;fontStyle=0;fontColor=#3C566C;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="18" y="124.0" width="272" height="26" as="geometry" />
+        </mxCell>
+        <mxCell parent="browser" id="line-72" edge="1" style="edgeStyle=none;rounded=0;startArrow=none;strokeColor=#A3B5C2;strokeWidth=1.3;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="18" y="181" as="sourcePoint" />
+            <mxPoint x="281" y="181" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell parent="browser" id="part-73" vertex="1" value="地図" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=16;fontStyle=0;fontColor=#3C566C;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="19" y="201.5" width="265" height="25" as="geometry" />
+        </mxCell>
+        <mxCell parent="browser" id="part-74" vertex="1" value="MapLibre GL JS" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=19;fontStyle=1;fontColor=#152D43;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="19" y="227.5" width="276" height="29" as="geometry" />
+        </mxCell>
+        <mxCell parent="browser" id="part-75" vertex="1" value="時系列グラフ" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=16;fontStyle=0;fontColor=#3C566C;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="19" y="279.5" width="265" height="25" as="geometry" />
+        </mxCell>
+        <mxCell parent="browser" id="part-76" vertex="1" value="Apache ECharts" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=19;fontStyle=1;fontColor=#152D43;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="19" y="305.5" width="276" height="29" as="geometry" />
+        </mxCell>
+        <mxCell parent="browser" id="part-77" vertex="1" value="スタイル・UI 部品" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=16;fontStyle=0;fontColor=#3C566C;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="19" y="357.5" width="265" height="25" as="geometry" />
+        </mxCell>
+        <mxCell parent="browser" id="part-78" vertex="1" value="Tailwind CSS  /  shadcn/ui" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=19;fontStyle=1;fontColor=#152D43;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="19" y="383.5" width="276" height="29" as="geometry" />
+        </mxCell>
+        <mxCell parent="1" id="sources" vertex="1" value="" style="rounded=0;fillColor=#FFF8F0;strokeColor=#874620;strokeWidth=1.7;dashed=0;dashPattern=6 4;html=0;">
+          <mxGeometry x="32" y="716" width="310" height="210" as="geometry" />
+        </mxCell>
+        <mxCell parent="sources" id="part-80" vertex="1" value="" style="rounded=0;fillColor=#F8E9D9;strokeColor=none;strokeWidth=1.5;dashed=0;dashPattern=6 4;html=0;">
+          <mxGeometry x="1" y="1" width="308" height="42" as="geometry" />
+        </mxCell>
+        <mxCell parent="sources" id="part-81" vertex="1" value="«外部システム»" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=16;fontStyle=1;fontColor=#874620;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="18" y="9.5" width="275" height="25" as="geometry" />
+        </mxCell>
+        <mxCell parent="sources" id="part-82" vertex="1" value="外部データ提供元" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=22;fontStyle=1;fontColor=#152D43;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="18" y="57.0" width="273" height="34" as="geometry" />
+        </mxCell>
+        <mxCell parent="sources" id="part-83" vertex="1" value="Citi Bike  /  乗車履歴・地点情報" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=16;fontStyle=0;fontColor=#3C566C;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="18" y="108.5" width="273" height="25" as="geometry" />
+        </mxCell>
+        <mxCell parent="sources" id="part-84" vertex="1" value="気象・休日情報などの提供元" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=16;fontStyle=0;fontColor=#3C566C;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="18" y="147.5" width="273" height="25" as="geometry" />
+        </mxCell>
+        <mxCell parent="1" id="line-85" edge="1" style="edgeStyle=none;rounded=0;startArrow=none;strokeColor=#16568A;strokeWidth=2.4;endArrow=block;endFill=1;endSize=5;exitX=1.0;exitY=0.2918552036199095;exitPerimeter=0;entryX=0.0;entryY=0.3765432098765432;entryPerimeter=0;" source="browser" target="vite">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell parent="1" id="part-86" vertex="1" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1.5;dashed=0;dashPattern=6 4;html=0;">
+          <mxGeometry x="348" y="308" width="196" height="28" as="geometry" />
+        </mxCell>
+        <mxCell parent="1" id="part-87" vertex="1" value="画面を取得" style="text;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=17;fontStyle=1;fontColor=#16568A;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="348" y="309.0" width="196" height="26" as="geometry" />
+        </mxCell>
+        <mxCell parent="1" id="part-88" vertex="1" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1.5;dashed=0;dashPattern=6 4;html=0;">
+          <mxGeometry x="348" y="352" width="196" height="28" as="geometry" />
+        </mxCell>
+        <mxCell parent="1" id="part-89" vertex="1" value="HTTP  /  HTML・JS・CSS" style="text;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=15;fontStyle=0;fontColor=#3C566C;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="348" y="354.5" width="196" height="23" as="geometry" />
+        </mxCell>
+        <mxCell parent="1" id="line-90" edge="1" style="edgeStyle=none;rounded=0;startArrow=none;strokeColor=#16568A;strokeWidth=2.4;endArrow=block;endFill=1;endSize=5;exitX=1.0;exitY=0.8212669683257918;exitPerimeter=0;entryX=0.0;entryY=0.517948717948718;entryPerimeter=0;" source="browser" target="api">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell parent="1" id="part-91" vertex="1" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1.5;dashed=0;dashPattern=6 4;html=0;">
+          <mxGeometry x="348" y="542" width="196" height="28" as="geometry" />
+        </mxCell>
+        <mxCell parent="1" id="part-92" vertex="1" value="地点・予測を照会" style="text;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=17;fontStyle=1;fontColor=#16568A;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="348" y="543.0" width="196" height="26" as="geometry" />
+        </mxCell>
+        <mxCell parent="1" id="part-93" vertex="1" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1.5;dashed=0;dashPattern=6 4;html=0;">
+          <mxGeometry x="348" y="586" width="196" height="28" as="geometry" />
+        </mxCell>
+        <mxCell parent="1" id="part-94" vertex="1" value="HTTP GET  /  JSON" style="text;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=15;fontStyle=0;fontColor=#3C566C;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="348" y="588.5" width="196" height="23" as="geometry" />
+        </mxCell>
+        <mxCell parent="1" id="line-95" edge="1" style="edgeStyle=none;rounded=0;startArrow=none;strokeColor=#874620;strokeWidth=2.4;endArrow=block;endFill=1;endSize=5;exitX=0.0;exitY=0.536036036036036;exitPerimeter=0;entryX=1.0;entryY=0.5095238095238095;entryPerimeter=0;" source="jobs" target="sources">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell parent="1" id="part-96" vertex="1" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1.5;dashed=0;dashPattern=6 4;html=0;">
+          <mxGeometry x="347" y="787" width="197" height="28" as="geometry" />
+        </mxCell>
+        <mxCell parent="1" id="part-97" vertex="1" value="外部データを取得" style="text;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=17;fontStyle=1;fontColor=#874620;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="347" y="788.0" width="197" height="26" as="geometry" />
+        </mxCell>
+        <mxCell parent="1" id="part-98" vertex="1" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1.5;dashed=0;dashPattern=6 4;html=0;">
+          <mxGeometry x="347" y="831" width="197" height="28" as="geometry" />
+        </mxCell>
+        <mxCell parent="1" id="part-99" vertex="1" value="HTTP  /  ZIP・JSON など" style="text;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=15;fontStyle=0;fontColor=#3C566C;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="347" y="833.5" width="197" height="23" as="geometry" />
+        </mxCell>
+        <mxCell parent="wsl" id="line-100" edge="1" style="edgeStyle=none;rounded=0;startArrow=none;strokeColor=#00695E;strokeWidth=2.4;endArrow=block;endFill=1;endSize=5;exitX=1.0;exitY=0.7589743589743589;exitPerimeter=0;entryX=0.0;entryY=0.20531400966183574;entryPerimeter=0;" source="api" target="store">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell parent="wsl" id="part-101" vertex="1" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1.5;dashed=0;dashPattern=6 4;html=0;">
+          <mxGeometry x="507" y="445" width="254" height="28" as="geometry" />
+        </mxCell>
+        <mxCell parent="wsl" id="part-102" vertex="1" value="地点・予測結果を参照" style="text;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=17;fontStyle=1;fontColor=#00695E;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="507" y="446.0" width="254" height="26" as="geometry" />
+        </mxCell>
+        <mxCell parent="wsl" id="part-103" vertex="1" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1.5;dashed=0;dashPattern=6 4;html=0;">
+          <mxGeometry x="507" y="489" width="254" height="28" as="geometry" />
+        </mxCell>
+        <mxCell parent="wsl" id="part-104" vertex="1" value="ファイルの読み取り" style="text;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=15;fontStyle=0;fontColor=#3C566C;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="507" y="491.5" width="254" height="23" as="geometry" />
+        </mxCell>
+        <mxCell parent="wsl" id="line-105" edge="1" style="edgeStyle=none;rounded=0;startArrow=none;strokeColor=#00695E;strokeWidth=2.4;endArrow=block;endFill=1;endSize=5;exitX=1.0;exitY=0.5855855855855856;exitPerimeter=0;entryX=0.0;entryY=0.7101449275362319;entryPerimeter=0;" source="jobs" target="store">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell parent="wsl" id="part-106" vertex="1" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1.5;dashed=0;dashPattern=6 4;html=0;">
+          <mxGeometry x="507" y="654" width="254" height="28" as="geometry" />
+        </mxCell>
+        <mxCell parent="wsl" id="part-107" vertex="1" value="データ・モデルを保存／参照" style="text;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=17;fontStyle=1;fontColor=#00695E;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="507" y="655.0" width="254" height="26" as="geometry" />
+        </mxCell>
+        <mxCell parent="wsl" id="part-108" vertex="1" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1.5;dashed=0;dashPattern=6 4;html=0;">
+          <mxGeometry x="507" y="698" width="254" height="28" as="geometry" />
+        </mxCell>
+        <mxCell parent="wsl" id="part-109" vertex="1" value="ファイルの読み書き" style="text;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=15;fontStyle=0;fontColor=#3C566C;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="507" y="700.5" width="254" height="23" as="geometry" />
+        </mxCell>
+        <mxCell parent="wsl" id="line-110" edge="1" style="edgeStyle=none;rounded=0;startArrow=none;strokeColor=#00695E;strokeWidth=2.4;endArrow=block;endFill=1;endSize=5;exitX=0.10321100917431193;exitY=1.0;exitPerimeter=0;entryX=0.1271551724137931;entryY=0.0;entryPerimeter=0;" source="notebook" target="store">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell parent="wsl" id="part-111" vertex="1" value="分析用データを参照" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=17;fontStyle=1;fontColor=#00695E;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="848" y="307.0" width="364" height="26" as="geometry" />
+        </mxCell>
+        <mxCell parent="wsl" id="part-112" vertex="1" value="Parquet ファイルの読み取り" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=16;fontStyle=0;fontColor=#3C566C;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="848" y="337.5" width="364" height="25" as="geometry" />
+        </mxCell>
+        <mxCell parent="1" id="line-113" edge="1" style="edgeStyle=none;rounded=0;startArrow=none;strokeColor=#A3B5C2;strokeWidth=1.5;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="32" y="1007" as="sourcePoint" />
+            <mxPoint x="1748" y="1007" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell parent="1" id="part-114" vertex="1" value="凡例" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=18;fontStyle=1;fontColor=#152D43;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="34" y="1034.0" width="65" height="28" as="geometry" />
+        </mxCell>
+        <mxCell parent="1" id="part-115" vertex="1" value="立体枠  実行環境　　破線枠  Compose 管理範囲　　円柱  DB ファイル　　書類  その他のファイル" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=16;fontStyle=0;fontColor=#3C566C;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="112" y="1035.5" width="810" height="25" as="geometry" />
+        </mxCell>
+        <mxCell parent="1" id="line-116" edge="1" style="edgeStyle=none;rounded=0;startArrow=none;strokeColor=#152D43;strokeWidth=2.3;endArrow=block;endFill=1;endSize=5;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="941" y="1048" as="sourcePoint" />
+            <mxPoint x="1000" y="1048" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell parent="1" id="part-117" vertex="1" value="呼び出し元から接続先へ　　青  Web 通信　　緑  ファイルアクセス　　茶  外部通信" style="text;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Noto Sans JP;fontSize=16;fontStyle=0;fontColor=#3C566C;fillColor=none;strokeColor=none;html=0;">
+          <mxGeometry x="1016" y="1035.5" width="730" height="25" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1780" height="1100" viewBox="0 0 1780 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Bike Forecast ローカル開発環境のシステム構成図</title>
+  <desc id="desc">ブラウザはViteから画面を読み込み、FastAPIに予測を問い合わせる。ジョブとAPIはWSLの保存領域を介して連携し、分析用のNotebookも加工済みデータを参照する。</desc>
+  <rect width="1780" height="1100" fill="#FFFFFF" />
+  <defs>
+    <marker id="arrow16568A" markerWidth="13" markerHeight="13" refX="12" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#16568A" />
+    </marker>
+    <marker id="arrow00695E" markerWidth="13" markerHeight="13" refX="12" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#00695E" />
+    </marker>
+    <marker id="arrow874620" markerWidth="13" markerHeight="13" refX="12" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#874620" />
+    </marker>
+    <marker id="arrow152D43" markerWidth="13" markerHeight="13" refX="12" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#152D43" />
+    </marker>
+  </defs>
+  <rect x="32" y="29" width="7" height="59" fill="#16568A" stroke="none" stroke-width="1.5" stroke-dasharray="none" />
+  <text x="56" y="44.95" fill="#16568A" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="17" font-weight="700" text-anchor="start">BIKE FORECAST     /     シェアサイクル運営支援</text>
+  <text x="54" y="87.55" fill="#152D43" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="33" font-weight="700" text-anchor="start">ローカル開発環境のシステム構成図</text>
+  <text x="1743" y="79.65" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="19" font-weight="700" text-anchor="end">C4  /  Deployment     •     MVP     /     #33</text>
+  <polyline points="32,111 1748,111" stroke="#152D43" stroke-width="2" fill="none" marker-end="none" />
+  <rect x="485" y="144" width="1263" height="838" fill="#F6F9FC" stroke="#658197" stroke-width="1.7" stroke-dasharray="none" />
+  <text x="508" y="185.4" fill="#152D43" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="24" font-weight="700" text-anchor="start">WSL 2  /  Ubuntu</text>
+  <text x="1720" y="182.6" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="16" font-weight="400" text-anchor="end">開発用ソースコードを各コンテナにバインドマウント</text>
+  <rect x="512" y="213" width="513" height="741" fill="#EFF5FB" stroke="#658197" stroke-width="1.5" stroke-dasharray="9 6" />
+  <text x="541" y="248.65" fill="#16568A" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="19" font-weight="700" text-anchor="start">Docker Compose 管理対象</text>
+  <polyline points="549,295 561,283 987,283 987,433 975,445" stroke="#16568A" stroke-width="1.7" fill="none" marker-end="none" />
+  <polyline points="975,295 987,283" stroke="#16568A" stroke-width="1.7" fill="none" marker-end="none" />
+  <rect x="549" y="295" width="426" height="150" fill="#FFFFFF" stroke="#16568A" stroke-width="1.7" stroke-dasharray="none" />
+  <rect x="550" y="296" width="424" height="41" fill="#E5EFF7" stroke="none" stroke-width="1.5" stroke-dasharray="none" />
+  <text x="566" y="321.6" fill="#16568A" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="16" font-weight="700" text-anchor="start">«Docker container»   フロントエンド</text>
+  <text x="567" y="367.05" fill="#152D43" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="23" font-weight="700" text-anchor="start">Vite 開発サーバー</text>
+  <text x="567" y="396.95" fill="#16568A" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="17" font-weight="700" text-anchor="start">Node.js 24  /  npm</text>
+  <text x="567" y="425.95" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="17" font-weight="400" text-anchor="start">HTML・JS・CSS を配信</text>
+  <polyline points="549,489 561,477 987,477 987,660 975,672" stroke="#16568A" stroke-width="1.7" fill="none" marker-end="none" />
+  <polyline points="975,489 987,477" stroke="#16568A" stroke-width="1.7" fill="none" marker-end="none" />
+  <rect x="549" y="489" width="426" height="183" fill="#FFFFFF" stroke="#16568A" stroke-width="1.7" stroke-dasharray="none" />
+  <rect x="550" y="490" width="424" height="41" fill="#E5EFF7" stroke="none" stroke-width="1.5" stroke-dasharray="none" />
+  <text x="566" y="515.6" fill="#16568A" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="16" font-weight="700" text-anchor="start">«Docker container»   バックエンド</text>
+  <text x="567" y="561.05" fill="#152D43" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="23" font-weight="700" text-anchor="start">FastAPI  /  REST API</text>
+  <text x="567" y="590.95" fill="#16568A" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="17" font-weight="700" text-anchor="start">Python 3.12  /  uv</text>
+  <text x="567" y="619.95" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="17" font-weight="400" text-anchor="start">地点情報・保存済みの最新予測を提供</text>
+  <text x="567" y="648.95" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="17" font-weight="400" text-anchor="start">共通パッケージ   data_access</text>
+  <polyline points="549,716 561,704 987,704 987,914 975,926" stroke="#16568A" stroke-width="1.7" fill="none" marker-end="none" />
+  <polyline points="975,716 987,704" stroke="#16568A" stroke-width="1.7" fill="none" marker-end="none" />
+  <rect x="549" y="716" width="426" height="210" fill="#FFFFFF" stroke="#16568A" stroke-width="1.7" stroke-dasharray="none" />
+  <rect x="550" y="717" width="424" height="41" fill="#E5EFF7" stroke="none" stroke-width="1.5" stroke-dasharray="none" />
+  <text x="566" y="742.6" fill="#16568A" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="16" font-weight="700" text-anchor="start">«Docker container»   ジョブ実行環境</text>
+  <text x="567" y="788.05" fill="#152D43" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="23" font-weight="700" text-anchor="start">bike_forecast  /  専用 CLI</text>
+  <text x="567" y="817.95" fill="#16568A" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="17" font-weight="700" text-anchor="start">Python 3.12  /  uv</text>
+  <text x="567" y="846.95" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="17" font-weight="400" text-anchor="start">データ取得・加工、モデル学習、需要予測</text>
+  <text x="567" y="875.95" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="17" font-weight="400" text-anchor="start">在庫推移の算出・時間帯別の属性判定</text>
+  <text x="567" y="904.95" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="17" font-weight="400" text-anchor="start">共通パッケージ   data_access</text>
+  <polyline points="1265,242 1277,230 1701,230 1701,412 1689,424" stroke="#00695E" stroke-width="1.7" fill="none" marker-end="none" />
+  <polyline points="1689,242 1701,230" stroke="#00695E" stroke-width="1.7" fill="none" marker-end="none" />
+  <rect x="1265" y="242" width="424" height="182" fill="#FFFFFF" stroke="#00695E" stroke-width="1.7" stroke-dasharray="none" />
+  <rect x="1266" y="243" width="422" height="41" fill="#E0F2ED" stroke="none" stroke-width="1.5" stroke-dasharray="none" />
+  <text x="1282" y="268.6" fill="#00695E" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="16" font-weight="700" text-anchor="start">«Python 仮想環境»   分析・モデル開発</text>
+  <text x="1283" y="314.05" fill="#152D43" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="23" font-weight="700" text-anchor="start">Jupyter Notebook</text>
+  <text x="1283" y="343.95" fill="#00695E" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="17" font-weight="700" text-anchor="start">Python 3.12  /  uv</text>
+  <text x="1283" y="372.95" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="17" font-weight="400" text-anchor="start">データの確認・分析とモデルの実験</text>
+  <text x="1283" y="401.95" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="17" font-weight="400" text-anchor="start">共通パッケージ   data_access</text>
+  <rect x="1251" y="540" width="464" height="414" fill="#EEF7F4" stroke="#00695E" stroke-width="1.7" stroke-dasharray="none" />
+  <text x="1273" y="577.35" fill="#00695E" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="21" font-weight="700" text-anchor="start">ローカルファイルシステム</text>
+  <path d="M1276 614C1276 601 1690 601 1690 614V699c0 13 -414 13 -414 0Z M1276 614c0 13 414 13 414 0" fill="#FFFFFF" stroke="#00695E" stroke-width="1.6" />
+  <text x="1297" y="659.65" fill="#152D43" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="19" font-weight="700" text-anchor="start">DuckDB ファイル</text>
+  <text x="1297" y="689.6" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="16" font-weight="400" text-anchor="start">予測結果・ジョブ実行履歴</text>
+  <path d="M1276 727h397l17 17v75h-414Z M1673 727v17h17" fill="#FFFFFF" stroke="#00695E" stroke-width="1.6" />
+  <text x="1297" y="769.65" fill="#152D43" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="19" font-weight="700" text-anchor="start">データファイル</text>
+  <text x="1297" y="799.6" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="16" font-weight="400" text-anchor="start">生データ・加工済みデータ（Parquet）</text>
+  <path d="M1276 837h397l17 17v75h-414Z M1673 837v17h17" fill="#FFFFFF" stroke="#00695E" stroke-width="1.6" />
+  <text x="1297" y="879.65" fill="#152D43" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="19" font-weight="700" text-anchor="start">モデルファイル</text>
+  <text x="1297" y="909.6" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="16" font-weight="400" text-anchor="start">バージョン別の学習済みモデル</text>
+  <polyline points="32,227 44,215 343,215 343,645 331,657" stroke="#16568A" stroke-width="1.7" fill="none" marker-end="none" />
+  <polyline points="331,227 343,215" stroke="#16568A" stroke-width="1.7" fill="none" marker-end="none" />
+  <rect x="32" y="227" width="299" height="430" fill="#FFFFFF" stroke="#16568A" stroke-width="1.7" stroke-dasharray="none" />
+  <rect x="33" y="228" width="297" height="41" fill="#E5EFF7" stroke="none" stroke-width="1.5" stroke-dasharray="none" />
+  <text x="49" y="253.6" fill="#16568A" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="16" font-weight="700" text-anchor="start">«実行環境»   Web ブラウザ</text>
+  <text x="50" y="299.05" fill="#152D43" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="23" font-weight="700" text-anchor="start">React アプリケーション</text>
+  <text x="50" y="328.95" fill="#16568A" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="17" font-weight="700" text-anchor="start">TypeScript  /  CSR</text>
+  <text x="50" y="357.95" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="17" font-weight="400" text-anchor="start">地点選択・期間指定・予測表示</text>
+  <polyline points="50,396 313,396" stroke="#A3B5C2" stroke-width="1.3" fill="none" marker-end="none" />
+  <text x="51" y="434.6" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="16" font-weight="400" text-anchor="start">地図</text>
+  <text x="51" y="463.65" fill="#152D43" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="19" font-weight="700" text-anchor="start">MapLibre GL JS</text>
+  <text x="51" y="512.6" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="16" font-weight="400" text-anchor="start">時系列グラフ</text>
+  <text x="51" y="541.65" fill="#152D43" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="19" font-weight="700" text-anchor="start">Apache ECharts</text>
+  <text x="51" y="590.6" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="16" font-weight="400" text-anchor="start">スタイル・UI 部品</text>
+  <text x="51" y="619.65" fill="#152D43" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="19" font-weight="700" text-anchor="start">Tailwind CSS  /  shadcn/ui</text>
+  <rect x="32" y="716" width="310" height="210" fill="#FFF8F0" stroke="#874620" stroke-width="1.7" stroke-dasharray="none" />
+  <rect x="33" y="717" width="308" height="42" fill="#F8E9D9" stroke="none" stroke-width="1.5" stroke-dasharray="none" />
+  <text x="50" y="743.6" fill="#874620" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="16" font-weight="700" text-anchor="start">«外部システム»</text>
+  <text x="50" y="797.7" fill="#152D43" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="22" font-weight="700" text-anchor="start">外部データ提供元</text>
+  <text x="50" y="842.6" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="16" font-weight="400" text-anchor="start">Citi Bike  /  乗車履歴・地点情報</text>
+  <text x="50" y="881.6" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="16" font-weight="400" text-anchor="start">気象・休日情報などの提供元</text>
+  <polyline points="343,344 549,344" stroke="#16568A" stroke-width="2.4" fill="none" marker-end="url(#arrow16568A)" />
+  <rect x="348" y="308" width="196" height="28" fill="#FFFFFF" stroke="none" stroke-width="1.5" stroke-dasharray="none" />
+  <text x="446.0" y="327.95" fill="#16568A" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="17" font-weight="700" text-anchor="middle">画面を取得</text>
+  <rect x="348" y="352" width="196" height="28" fill="#FFFFFF" stroke="none" stroke-width="1.5" stroke-dasharray="none" />
+  <text x="446.0" y="371.25" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="15" font-weight="400" text-anchor="middle">HTTP  /  HTML・JS・CSS</text>
+  <polyline points="343,578 549,578" stroke="#16568A" stroke-width="2.4" fill="none" marker-end="url(#arrow16568A)" />
+  <rect x="348" y="542" width="196" height="28" fill="#FFFFFF" stroke="none" stroke-width="1.5" stroke-dasharray="none" />
+  <text x="446.0" y="561.95" fill="#16568A" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="17" font-weight="700" text-anchor="middle">地点・予測を照会</text>
+  <rect x="348" y="586" width="196" height="28" fill="#FFFFFF" stroke="none" stroke-width="1.5" stroke-dasharray="none" />
+  <text x="446.0" y="605.25" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="15" font-weight="400" text-anchor="middle">HTTP GET  /  JSON</text>
+  <polyline points="549,823 342,823" stroke="#874620" stroke-width="2.4" fill="none" marker-end="url(#arrow874620)" />
+  <rect x="347" y="787" width="197" height="28" fill="#FFFFFF" stroke="none" stroke-width="1.5" stroke-dasharray="none" />
+  <text x="445.5" y="806.95" fill="#874620" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="17" font-weight="700" text-anchor="middle">外部データを取得</text>
+  <rect x="347" y="831" width="197" height="28" fill="#FFFFFF" stroke="none" stroke-width="1.5" stroke-dasharray="none" />
+  <text x="445.5" y="850.25" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="15" font-weight="400" text-anchor="middle">HTTP  /  ZIP・JSON など</text>
+  <polyline points="987,625 1251,625" stroke="#00695E" stroke-width="2.4" fill="none" marker-end="url(#arrow00695E)" />
+  <rect x="992" y="589" width="254" height="28" fill="#FFFFFF" stroke="none" stroke-width="1.5" stroke-dasharray="none" />
+  <text x="1119.0" y="608.95" fill="#00695E" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="17" font-weight="700" text-anchor="middle">地点・予測結果を参照</text>
+  <rect x="992" y="633" width="254" height="28" fill="#FFFFFF" stroke="none" stroke-width="1.5" stroke-dasharray="none" />
+  <text x="1119.0" y="652.25" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="15" font-weight="400" text-anchor="middle">ファイルの読み取り</text>
+  <polyline points="987,834 1251,834" stroke="#00695E" stroke-width="2.4" fill="none" marker-end="url(#arrow00695E)" />
+  <rect x="992" y="798" width="254" height="28" fill="#FFFFFF" stroke="none" stroke-width="1.5" stroke-dasharray="none" />
+  <text x="1119.0" y="817.95" fill="#00695E" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="17" font-weight="700" text-anchor="middle">データ・モデルを保存／参照</text>
+  <rect x="992" y="842" width="254" height="28" fill="#FFFFFF" stroke="none" stroke-width="1.5" stroke-dasharray="none" />
+  <text x="1119.0" y="861.25" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="15" font-weight="400" text-anchor="middle">ファイルの読み書き</text>
+  <polyline points="1310,424 1310,540" stroke="#00695E" stroke-width="2.4" fill="none" marker-end="url(#arrow00695E)" />
+  <text x="1333" y="469.95" fill="#00695E" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="17" font-weight="700" text-anchor="start">分析用データを参照</text>
+  <text x="1333" y="499.6" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="16" font-weight="400" text-anchor="start">Parquet ファイルの読み取り</text>
+  <polyline points="32,1007 1748,1007" stroke="#A3B5C2" stroke-width="1.5" fill="none" marker-end="none" />
+  <text x="34" y="1054.3" fill="#152D43" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="18" font-weight="700" text-anchor="start">凡例</text>
+  <text x="112" y="1053.6" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="16" font-weight="400" text-anchor="start">立体枠  実行環境　　破線枠  Compose 管理範囲　　円柱  DB ファイル　　書類  その他のファイル</text>
+  <polyline points="941,1048 1000,1048" stroke="#152D43" stroke-width="2.3" fill="none" marker-end="url(#arrow152D43)" />
+  <text x="1016" y="1053.6" fill="#3C566C" font-family="Noto Sans JP, Yu Gothic, sans-serif" font-size="16" font-weight="400" text-anchor="start">呼び出し元から接続先へ　　青  Web 通信　　緑  ファイルアクセス　　茶  外部通信</text>
+</svg>
